@@ -11,7 +11,7 @@ Welcome to my penetration testing and CTF write-ups repository. Here I document 
 
 | Room Name | Platform | Difficulty | OS | Key Techniques | Write-up |
 | :--- | :---: | :---: | :---: | :--- | :---: |
-| *Example: Blue* | TryHackMe | Easy | Windows | EternalBlue (MS17-010), Metasploit | [Read Report](./Easy/Blue/README.md) |
+| *Example: Active Directory* | TryHackMe | Hard | Windows | Constrained Delegation o Resource-Based Constrained Delegation | [Read Report](./Easy/Blue/README.md) |
 | *Example: Active Directory* | TryHackMe | Medium | Windows AD | AS-REP Roasting, BloodHound, DCSync | [Read Report](./Medium/Example-AD/README.md) |
 
 ---
