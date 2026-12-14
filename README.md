@@ -11,9 +11,8 @@ Welcome to my penetration testing and CTF write-ups repository. Here I document 
 
 | Room Name | Platform | Difficulty | OS | Key Techniques | Write-up |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **Reset** | TryHackMe | Medium | Windows AD | RID Brute, AS-REP Roasting, Constrained Delegation, DCSync | [Read Report](./Reset%20Try%20Hack%20Me/README.md) |
 
-| Reset | TryHackMe | Medium | Windows AD | AS-REP Roasting, Constrained Delegation, DCSync | [Read Report](./Reset%20Try%20Hack%20Me/README.md) |
-| *Example: Active Directory* | TryHackMe | Medium | Windows AD | AS-REP Roasting, BloodHound, DCSync | [Read Report](./Medium/Example-AD/README.md) |
 
 ---
 
