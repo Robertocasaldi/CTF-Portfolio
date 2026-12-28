@@ -12,8 +12,6 @@ Welcome to my penetration testing and CTF write-ups repository. Here I document 
 | Room Name | Platform | Difficulty | OS | Key Techniques | Write-up |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **Reset** | TryHackMe | Medium | Windows AD | RID Brute, AS-REP Roasting, Constrained Delegation, DCSync | [Read Report](./Reset%20Try%20Hack%20Me/README.md) |
-
-
 | **Blueprint** | TryHackMe | Easy | Windows | osCommerce 2.3.4 RCE, PHP Code Injection | [Read Report](./Blueprint/README.md) |
 
 ---
